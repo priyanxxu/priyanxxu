@@ -15,8 +15,360 @@
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
+<style>
+    /* ===========================
+   GOOGLE FONT
+=========================== */
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(-45deg,#07131f,#102b4e,#0a4f63,#09203f);
+    background-size:400% 400%;
+    animation: gradientBG 18s ease infinite;
+    color:#fff;
+    overflow-x:hidden;
+    padding:40px 15px;
+}
+
+/* ===========================
+   Animated Background
+=========================== */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#00f7ff25;
+    border-radius:50%;
+    top:-150px;
+    left:-120px;
+    filter:blur(80px);
+    animation:float1 10s infinite alternate;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:#ff00d440;
+    border-radius:50%;
+    right:-120px;
+    bottom:-120px;
+    filter:blur(100px);
+    animation:float2 12s infinite alternate;
+    z-index:-1;
+}
+
+@keyframes float1{
+    from{
+        transform:translateY(0) translateX(0);
+    }
+    to{
+        transform:translateY(80px) translateX(80px);
+    }
+}
+
+@keyframes float2{
+    from{
+        transform:translateY(0) translateX(0);
+    }
+    to{
+        transform:translateY(-70px) translateX(-70px);
+    }
+}
+
+@keyframes gradientBG{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* ===========================
+   Container
+=========================== */
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+header h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+header span{
+    background:linear-gradient(90deg,#00f7ff,#00ff88,#ffe600);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+header p{
+    margin-top:12px;
+    color:#d7d7d7;
+    font-size:1.1rem;
+}
+
+.views{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    border-radius:50px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    transition:.4s;
+}
+
+.views:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,255,255,.35);
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.card{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border-radius:22px;
+    padding:30px;
+    margin-bottom:30px;
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:200px;
+    background:rgba(255,255,255,.08);
+    border-radius:50%;
+    right:-90px;
+    top:-90px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,255,255,.18);
+}
+
+.card h2{
+    margin-bottom:22px;
+    color:#00f7ff;
+}
+
+/* ===========================
+   About
+=========================== */
+
+.card ul{
+    list-style:none;
+}
+
+.card ul li{
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    transition:.3s;
+}
+
+.card ul li:last-child{
+    border:none;
+}
+
+.card ul li:hover{
+    padding-left:10px;
+    color:#00ffe5;
+}
+
+/* ===========================
+   Skills
+=========================== */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skills span{
+    padding:12px 22px;
+    border-radius:40px;
+    background:linear-gradient(135deg,#00d2ff,#3a7bd5);
+    font-weight:500;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.skills span:hover{
+    transform:translateY(-7px) scale(1.08);
+    box-shadow:0 10px 25px rgba(0,255,255,.45);
+}
+
+/* ===========================
+   GitHub Stats
+=========================== */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.stats img{
+    width:100%;
+    border-radius:18px;
+    transition:.4s;
+    border:2px solid transparent;
+}
+
+.stats img:hover{
+    transform:scale(1.04);
+    border-color:#00f7ff;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+.card a{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:white;
+    padding:14px 24px;
+    margin:8px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#5b247a,#1bcedf);
+    transition:.35s;
+    font-weight:500;
+}
+
+.card a:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 30px rgba(0,255,255,.3);
+}
+
+.card a i{
+    font-size:20px;
+}
+
+/* ===========================
+   Quote
+=========================== */
+
+.quote{
+    text-align:center;
+}
+
+.quote p{
+    font-size:1.3rem;
+    font-style:italic;
+    color:#ffe600;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:20px;
+    color:#ccc;
+    font-size:.95rem;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#08111f;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00d2ff;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#00ffe5;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.1rem;
+}
+
+.card{
+    padding:22px;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.skills{
+    justify-content:center;
+}
+
+.card a{
+    width:100%;
+    justify-content:center;
+}
+
+.quote p{
+    font-size:1.05rem;
+}
+
+}
+</style>
 <body>
+    
 
     <div class="container">
 
