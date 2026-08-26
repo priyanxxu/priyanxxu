@@ -94,18 +94,29 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 
 ---
 
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    alt="Priyanshu's GitHub Stats"
+    height="180"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanxxu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanxxu&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
 </p>
-
----
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
 
 # 🏆 Coding Profiles
 
