@@ -1,12 +1,25 @@
-<h1 align="center">Hi 👋, I'm Priyanshu Kumar</h1>
+# Hi 👋, I'm Priyanshu Kumar
 
-<h3 align="center">
-🚀 Computer Science Engineering Student | Full Stack Developer | Competitive Programmer
-</h3>
+### 🚀 Computer Science Engineering Student | Full Stack Developer | Competitive Programmer
 
 <p align="center">
   <a href="https://github.com/priyanxxu">
-    <img src="https://komarev.com/ghpvc/?username=priyanxxu&label=Profile%20Views&color=0e75b6&style=flat" />
+    <img src="https://komarev.com/ghpvc/?username=priyanxxu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/priyanxxu">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/25_CSE_0336/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/priyanshu09u">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
 </p>
 
@@ -14,141 +27,122 @@
 
 ## 👨‍💻 About Me
 
-🎓 B.Tech Computer Science Engineering Student  
-💻 Passionate about Software Development, Web Technologies & Problem Solving  
-🚀 Building projects that combine creativity with technology  
-🧠 Improving my Data Structures & Algorithms skills every day  
-🌱 Currently exploring Full Stack Development and Modern Technologies  
+I'm a **B.Tech Computer Science Engineering student** passionate about building impactful software and continuously improving my problem-solving skills.
 
-> "Code. Learn. Build. Improve. Repeat." 🚀
+* 🎓 Pursuing **B.Tech in Computer Science Engineering**
+* 💻 Interested in **Software Development, Web Technologies & Problem Solving**
+* 🚀 Building projects that combine **creativity with technology**
+* 🧠 Strengthening my **Data Structures & Algorithms** skills
+* 🌱 Exploring **Full Stack Development, Cloud Computing & Modern Technologies**
+* 🎯 Goal: To become a skilled **Software Development Engineer**
 
-
----
-
-## 🔗 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/priyanxxu">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://leetcode.com/u/25_CSE_0336/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
-</a>
-
-<a href="https://www.hackerrank.com/profile/priyanshu09u">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white">
-</a>
-
-</p>
-
+> **"Code. Learn. Build. Improve. Repeat." 🚀**
 
 ---
 
 # 💻 Tech Stack
 
-### Programming Languages
+### 👨‍💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js" alt="Programming Languages" />
 </p>
 
-
-### Web Development
+### 🌐 Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,mongodb" alt="Web Development Technologies" />
 </p>
 
-
-### Tools & Platforms
+### 🛠️ Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel" alt="Tools and Platforms" />
 </p>
-
 
 ---
 
-# 🧩 Skills & Interests
+# 🧩 Skills
 
 <table>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-### Development
+### 💻 Development
 
-✔ Frontend Development  
-✔ Backend Development  
-✔ REST APIs  
-✔ Database Management  
-✔ Responsive Web Design  
+* Frontend Development
+* Backend Development
+* REST API Development
+* Database Management
+* Responsive Web Design
 
 </td>
 
-<td>
+<td width="50%" valign="top">
 
-### Computer Science
+### 🧠 Computer Science
 
-✔ Data Structures & Algorithms  
-✔ Object Oriented Programming  
-✔ Operating Systems  
-✔ Computer Networks  
-✔ Problem Solving  
+* Data Structures & Algorithms
+* Object-Oriented Programming
+* Operating Systems
+* Computer Networks
+* Problem Solving
 
 </td>
 </tr>
 </table>
 
-
 ---
 
 # 📊 GitHub Statistics
 
-
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanxxu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
 # 🏆 Coding Profiles
 
-| Platform | Profile |
-|----------|---------|
-| 🟡 LeetCode | 25_CSE_0336 |
-| 🟢 HackerRank | priyanshu09u |
-| 🟣 GitHub | priyanxxu |
-| 🔵 LinkedIn | Priyanshu Kumar |
+| Platform          | Profile                                                                   |
+| :---------------- | :------------------------------------------------------------------------ |
+| 🟡 **LeetCode**   | [25_CSE_0336](https://leetcode.com/u/25_CSE_0336/)                        |
+| 🟢 **HackerRank** | [priyanshu09u](https://www.hackerrank.com/profile/priyanshu09u)           |
+| 🟣 **GitHub**     | [priyanxxu](https://github.com/priyanxxu)                                 |
+| 🔵 **LinkedIn**   | [Priyanshu Kumar](https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/) |
 
+---
+
+# 🚀 What I'm Currently Working On
+
+* 🌐 Improving my **Full Stack Development** skills
+* 🧩 Practicing **Data Structures & Algorithms**
+* ☁️ Learning about **Cloud Computing**
+* 🏗️ Exploring **System Design concepts**
+* 💡 Building real-world projects and improving my portfolio
 
 ---
 
 # ⚡ Fun Facts
 
-✨ I enjoy solving coding problems  
-✨ I love exploring new technologies  
-✨ I believe every bug teaches something new  
-✨ Coffee + Code = Productivity ☕
-
+* 💡 I enjoy solving challenging coding problems.
+* 🔍 I love exploring new technologies and learning how things work.
+* 🐛 I believe every bug teaches something new.
+* ☕ **Coffee + Code = Productivity**
 
 ---
 
-<h2 align="center">
-Thanks for visiting my profile ❤️
-</h2>
+<h2 align="center">🤝 Let's Connect & Build Something Amazing!</h2>
 
 <p align="center">
-Let's connect, collaborate and build something amazing 🚀
+  <i>Feel free to connect, collaborate, or discuss technology and exciting projects. 🚀</i>
 </p>
 
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
