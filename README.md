@@ -112,13 +112,6 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 
 <p align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanxxu&layout=compact&theme=tokyonight&hide_border=true" 
-    alt="Top Languages" 
-  />
-</p>
-
-<p align="center">
-  <img 
     src="https://komarev.com/ghpvc/?username=priyanxxu&label=Profile%20Views&color=0e75b6&style=flat" 
     alt="Profile Views" 
   />
