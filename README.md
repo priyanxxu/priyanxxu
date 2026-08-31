@@ -110,8 +110,6 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
   />
 </p>
 
-<p align="center">
-
 # 🏆 Coding Profiles
 
 | Platform          | Profile                                                                   |
