@@ -1,705 +1,241 @@
-<!DOCTYPE html>
-<html lang="en">
 
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ================= HEADER ================= -->
 
-<title>Priyanshu Kumar | Developer Portfolio</title>
+<div align="center">
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080D1A,50:12304A,100:087E8B&text=Priyanshu%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Experiences&descAlignY=58&descSize=17" width="100%" />
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<br/>
 
+### `CSE STUDENT` · `FULL STACK DEVELOPER` · `PROBLEM SOLVER`
 
-<style>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=42D9E8&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Competitive+Programmer;Exploring+Cloud+Computing;Turning+Ideas+Into+Code" />
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+<br/>
 
-body{
-
-    font-family:'Inter',sans-serif;
-
-    background:
-    radial-gradient(circle at top left,#06b6d433,transparent 35%),
-    radial-gradient(circle at bottom right,#9333ea44,transparent 35%),
-    linear-gradient(135deg,#020617,#111827);
-
-    color:white;
-
-    min-height:100vh;
-
-    padding:40px 20px;
-
-}
-
-
-/* Background Glow */
-
-body::before,
-body::after{
-
-    content:"";
-
-    position:fixed;
-
-    width:400px;
-    height:400px;
-
-    border-radius:50%;
-
-    filter:blur(100px);
-
-    z-index:-1;
-
-}
-
-
-body::before{
-
-    background:#06b6d455;
-
-    top:-150px;
-    left:-150px;
-
-}
-
-
-body::after{
-
-    background:#9333ea55;
-
-    bottom:-150px;
-    right:-150px;
-
-}
-
-
-
-/* Container */
-
-.container{
-
-    max-width:1100px;
-
-    margin:auto;
-
-}
-
-
-
-/* Header */
-
-
-header{
-
-    text-align:center;
-
-    margin-bottom:40px;
-
-}
-
-
-header h1{
-
-    font-size:3rem;
-
-    font-weight:800;
-
-}
-
-
-.gradient{
-
-    background:
-
-    linear-gradient(
-    90deg,
-    #22d3ee,
-    #34d399,
-    #facc15
-    );
-
-    -webkit-background-clip:text;
-
-    color:transparent;
-
-}
-
-
-header h3{
-
-    margin-top:15px;
-
-    color:#cbd5e1;
-
-}
-
-
-
-.profile-view{
-
-    margin-top:25px;
-
-}
-
-
-
-.profile-view img{
-
-    border-radius:20px;
-
-}
-
-
-
-/* Cards */
-
-.card{
-
-    background:
-
-    rgba(255,255,255,0.08);
-
-    border:
-
-    1px solid rgba(255,255,255,.15);
-
-    backdrop-filter:blur(20px);
-
-    padding:30px;
-
-    border-radius:25px;
-
-    margin-bottom:30px;
-
-    transition:.4s;
-
-}
-
-
-
-.card:hover{
-
-    transform:translateY(-8px);
-
-    box-shadow:
-
-    0 20px 50px rgba(0,0,0,.4);
-
-}
-
-
-
-.card h2{
-
-    color:#22d3ee;
-
-    margin-bottom:20px;
-
-}
-
-
-
-/* Links */
-
-
-.social a{
-
-    display:inline-block;
-
-    margin:10px;
-
-}
-
-
-
-.social img{
-
-    transition:.3s;
-
-}
-
-
-.social img:hover{
-
-    transform:translateY(-5px);
-
-}
-
-
-
-/* Skills */
-
-
-.skills img{
-
-    margin:10px;
-
-}
-
-
-
-/* Table */
-
-
-table{
-
-    width:100%;
-
-    border-collapse:collapse;
-
-}
-
-
-
-td{
-
-    padding:20px;
-
-    vertical-align:top;
-
-}
-
-
-
-td h3{
-
-    color:#22d3ee;
-
-}
-
-
-
-li{
-
-    list-style:none;
-
-    padding:7px;
-
-    color:#cbd5e1;
-
-}
-
-
-
-/* Stats */
-
-
-.stats{
-
-    display:flex;
-
-    justify-content:center;
-
-    gap:20px;
-
-    flex-wrap:wrap;
-
-}
-
-
-.stats img{
-
-    max-width:450px;
-
-    width:100%;
-
-    border-radius:20px;
-
-}
-
-
-
-/* Coding Profiles */
-
-
-.profile-table td{
-
-    border-bottom:1px solid #ffffff22;
-
-}
-
-
-.profile-table{
-
-    text-align:center;
-
-}
-
-
-
-.profile-table tr:hover{
-
-    background:#ffffff10;
-
-}
-
-
-
-/* Quote */
-
-
-.quote{
-
-    text-align:center;
-
-    font-size:1.4rem;
-
-    color:#facc15;
-
-    font-style:italic;
-
-}
-
-
-
-/* Footer */
-
-
-footer{
-
-    text-align:center;
-
-    margin-top:30px;
-
-    color:#94a3b8;
-
-}
-
-
-
-/* Responsive */
-
-
-@media(max-width:700px){
-
-header h1{
-
-    font-size:2rem;
-
-}
-
-
-td{
-
-    display:block;
-
-}
-
-
-.stats img{
-
-    width:100%;
-
-}
-
-
-}
-
-
-</style>
-
-</head>
-
-
-<body>
-
-
-<div class="container">
-
-
-<header>
-
-<h1>
-Hi 👋, I'm 
-<span class="gradient">
-Priyanshu Kumar
-</span>
-</h1>
-
-
-<h3>
-🚀 Computer Science Engineering Student |
-Full Stack Developer |
-Competitive Programmer
-</h3>
-
-
-<div class="profile-view">
-
-<img src="https://komarev.com/ghpvc/?username=priyanxxu&label=Profile%20Views&color=0e75b6&style=flat">
-
-</div>
-
-
-</header>
-
-
-
-
-<section class="card">
-
-<h2>👨‍💻 About Me</h2>
-
-
-<ul>
-
-<li>🎓 B.Tech Computer Science Engineering Student</li>
-
-<li>💻 Passionate about Software Development, Web Technologies & Problem Solving</li>
-
-<li>🚀 Building projects that combine creativity with technology</li>
-
-<li>🧠 Improving Data Structures & Algorithms skills every day</li>
-
-<li>🌱 Exploring Full Stack Development and Modern Technologies</li>
-
-</ul>
-
-
-<p class="quote">
-
-"Code. Learn. Build. Improve. Repeat." 🚀
-
-</p>
-
-
-</section>
-
-
-
-
-
-<section class="card social">
-
-<h2>🔗 Connect With Me</h2>
-
-
+<a href="https://deployment1-vjyo.vercel.app/">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
+</a>
 <a href="https://github.com/priyanxxu">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github">
+  <img src="https://img.shields.io/badge/GITHUB-101B30?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-
 <a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+  <img src="https://img.shields.io/badge/LINKEDIN-101B30?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 
+<br/><br/>
 
-<a href="https://leetcode.com/u/25_CSE_0336/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode">
-</a>
-
-
-<a href="https://www.hackerrank.com/profile/priyanshu09u">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank">
-</a>
-
-
-</section>
-
-
-
-
-
-<section class="card skills">
-
-
-<h2>💻 Tech Stack</h2>
-
-
-<h3>Programming Languages</h3>
-
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js">
-
-
-
-<h3>Web Development</h3>
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,mongodb">
-
-
-
-<h3>Tools & Platforms</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel">
-
-
-</section>
-
-
-
-
-
-<section class="card">
-
-
-<h2>🧩 Skills & Interests</h2>
-
-
-<table>
-
-<tr>
-
-<td>
-
-<h3>Development</h3>
-
-<ul>
-
-<li>✔ Frontend Development</li>
-<li>✔ Backend Development</li>
-<li>✔ REST APIs</li>
-<li>✔ Database Management</li>
-<li>✔ Responsive Design</li>
-
-</ul>
-
-</td>
-
-
-
-<td>
-
-<h3>Computer Science</h3>
-
-<ul>
-
-<li>✔ Data Structures & Algorithms</li>
-<li>✔ Object Oriented Programming</li>
-<li>✔ Operating Systems</li>
-<li>✔ Computer Networks</li>
-<li>✔ Problem Solving</li>
-
-</ul>
-
-
-</td>
-
-
-</tr>
-
-</table>
-
-
-</section>
-
-
-
-
-
-<section class="card">
-
-<h2>📊 GitHub Statistics</h2>
-
-
-<div class="stats">
-
-
-<img src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight">
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight">
-
+<img src="https://komarev.com/ghpvc/?username=priyanxxu&label=PROFILE%20VIEWS&color=087E8B&style=flat-square" />
 
 </div>
 
+---
 
-</section>
+<!-- ================= ABOUT ================= -->
 
+## ◈ ABOUT ME
 
+<img align="right" width="280" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanxxu&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=42D9E8&text_color=C9D6E8" />
 
+I'm a **B.Tech Computer Science Engineering student** passionate about software development, technology, and problem-solving.
 
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Interested in Full Stack Development.
+- 🧠 Practicing Data Structures & Algorithms.
+- ☁️ Exploring Cloud Computing and System Design.
+- 🚀 Building projects that solve real-world problems.
+- 🎯 Working towards becoming a skilled Software Development Engineer.
 
-<section class="card">
+<br clear="right"/>
 
+> *"Code. Learn. Build. Improve. Repeat."*
 
-<h2>🏆 Coding Profiles</h2>
+---
 
+<!-- ================= TECH STACK ================= -->
 
-<table class="profile-table">
+## ◈ TECHNOLOGY ARSENAL
 
-
-<tr>
-<td>🟡 LeetCode</td>
-<td>25_CSE_0336</td>
-</tr>
-
-
-<tr>
-<td>🟢 HackerRank</td>
-<td>priyanshu09u</td>
-</tr>
-
-
-<tr>
-<td>🟣 GitHub</td>
-<td>priyanxxu</td>
-</tr>
-
-
-<tr>
-<td>🔵 LinkedIn</td>
-<td>Priyanshu Kumar</td>
-</tr>
-
-
-</table>
-
-
-</section>
-
-
-
-
-
-<section class="card">
-
-
-<h2>⚡ Fun Facts</h2>
-
-
-<ul>
-
-<li>✨ I enjoy solving coding problems</li>
-
-<li>✨ I love exploring new technologies</li>
-
-<li>✨ Every bug teaches something new</li>
-
-<li>✨ Coffee + Code = Productivity ☕</li>
-
-
-</ul>
-
-
-</section>
-
-
-
-
-
-<footer>
-
-<h2>
-Thanks for visiting my profile ❤️
-</h2>
+### Languages
 
 <p>
-Let's connect, collaborate and build something amazing 🚀
+<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js&theme=dark" />
 </p>
 
-</footer>
+### Frontend Development
 
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark" />
+</p>
 
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel&theme=dark" />
+</p>
+
+---
+
+<!-- ================= SKILLS ================= -->
+
+## ◈ CORE COMPETENCIES
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 DEVELOPMENT
+
+- Frontend Development
+- Backend Development
+- REST API Development
+- Database Management
+- Responsive Web Design
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 COMPUTER SCIENCE
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Operating Systems
+- Computer Networks
+- Problem Solving
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## ◈ FEATURED PROJECTS
+
+### 🚀 CampusPulse
+**AI-Powered Campus Event Management Platform**
+
+- Full-stack campus event management platform.
+- Student event discovery and registration.
+- Organizer dashboards and event management.
+- Role-based access for students, organizers, and admins.
+
+**Tech:** React · Node.js · Express.js · MySQL
+
+### 🌐 Personal Portfolio
+
+**My Digital Space**
+
+- Personal portfolio website.
+- Showcases projects, skills, and development journey.
+- Responsive web experience.
+
+<a href="https://deployment1-vjyo.vercel.app/">
+  <img src="https://img.shields.io/badge/VIEW%20LIVE%20PORTFOLIO-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
+</a>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=42D9E8&icon_color=42D9E8&text_color=C9D6E8" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight&hide_border=true&background=080D1A&ring=42D9E8&fire=42D9E8&currStreakLabel=42D9E8" />
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-activity-graph.vercel.app/graph?username=priyanxxu&bg_color=080D1A&color=C9D6E8&line=42D9E8&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
+---
 
-</body>
+<!-- ================= CODING PROFILES ================= -->
 
-</html>
+## ◈ CODING PROFILES
+
+<div align="center">
+
+<a href="https://leetcode.com/u/25_CSE_0336/">
+  <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://www.hackerrank.com/profile/priyanshu09u">
+  <img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+</a>
+
+<a href="https://github.com/priyanxxu">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- ================= CURRENTLY LEARNING ================= -->
+
+## ◈ CURRENT FOCUS
+
+| Area | Focus |
+|:---|:---|
+| 🌐 Development | Full Stack Development |
+| 🧩 DSA | Problem Solving & Algorithms |
+| ☁️ Cloud | Cloud Computing |
+| 🏗️ Architecture | System Design |
+| 🚀 Projects | Real-World Applications |
+
+---
+
+<!-- ================= PERSONAL ================= -->
+
+## ◈ BEYOND THE CODE
+
+- 💡 I enjoy solving challenging coding problems.
+- 🔍 Always curious about new technologies.
+- 🐛 Every bug is an opportunity to learn.
+- ☕ Coffee + Code = Productivity.
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,100:087E8B&height=2&section=footer" width="100%" />
+
+## LET'S CONNECT & BUILD SOMETHING AMAZING
+
+*Open to learning, collaboration, and exciting development opportunities.*
+
+<br/>
+
+<a href="https://deployment1-vjyo.vercel.app/">
+  <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
+</a>
+
+<a href="mailto:">
+  <img src="https://img.shields.io/badge/LET'S%20CONNECT-101B30?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**⭐ Thanks for visiting my profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,100:080D1A&height=100&section=footer" width="100%" />
+
+</div>
