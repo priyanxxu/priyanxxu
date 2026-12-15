@@ -1,92 +1,89 @@
 
-# Hi 👋, I'm Priyanshu Kumar
+<!-- ================================================= -->
+<!--              PRIYANSHU KUMAR README              -->
+<!-- ================================================= -->
 
-### 🚀 Computer Science Engineering Student | Full Stack Developer | Competitive Programmer
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/priyanxxu">
-    <img src="https://komarev.com/ghpvc/?username=priyanxxu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080D1A,50:12304A,100:087E8B&text=Priyanshu%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Experiences&descAlignY=58&descSize=17" width="100%" />
 
-<p align="center">
-  <a href="https://deployment1-vjyo.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://github.com/priyanxxu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/25_CSE_0336/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/priyanshu09u">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>
+### `CSE STUDENT` · `FULL STACK DEVELOPER` · `COMPETITIVE PROGRAMMER`
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=42D9E8&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Competitive+Programmer;Exploring+Cloud+Computing;Turning+Ideas+Into+Code" />
 
-## 🌐 My Portfolio
+<br/>
 
-<p align="center">
-  <a href="https://deployment1-vjyo.vercel.app/">
-    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-Visit%20Now-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+<a href="https://github.com/priyanxxu">
+  <img src="https://img.shields.io/badge/GITHUB-101B30?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
+  <img src="https://img.shields.io/badge/LINKEDIN-101B30?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="https://leetcode.com/u/25_CSE_0336/">
+  <img src="https://img.shields.io/badge/LEETCODE-101B30?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+</a>
+<a href="https://www.hackerrank.com/profile/priyanshu09u">
+  <img src="https://img.shields.io/badge/HACKERRANK-101B30?style=for-the-badge&logo=hackerrank&logoColor=2EC866" />
+</a>
 
-<p align="center">
-  Explore my projects, technical skills, achievements, and development journey through my personal portfolio.
-</p>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=priyanxxu&label=PROFILE%20VIEWS&color=087E8B&style=flat-square" />
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## ◈ ABOUT ME
 
-I'm a **B.Tech Computer Science Engineering student** passionate about building impactful software and continuously improving my problem-solving skills.
+I'm a **B.Tech Computer Science Engineering student** passionate about building impactful software, exploring modern technologies, and continuously improving my problem-solving skills.
 
-- 🎓 Pursuing **B.Tech in Computer Science Engineering**
-- 💻 Interested in **Software Development, Web Technologies & Problem Solving**
-- 🚀 Building projects that combine **creativity with technology**
-- 🧠 Strengthening my **Data Structures & Algorithms** skills
-- 🌱 Exploring **Full Stack Development, Cloud Computing & Modern Technologies**
-- 🎯 Goal: To become a skilled **Software Development Engineer**
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Interested in Software Development and Web Technologies.
+- 🚀 Building projects that combine creativity with technology.
+- 🧠 Strengthening my Data Structures & Algorithms skills.
+- 🌱 Exploring Full Stack Development and Cloud Computing.
+- 🎯 Goal: To become a skilled Software Development Engineer.
 
-> **"Code. Learn. Build. Improve. Repeat."** 🚀
+> *"Code. Learn. Build. Improve. Repeat."* 🚀
 
 ---
 
-## 💻 Tech Stack
+## ◈ TECHNOLOGY ARSENAL
 
-### 👨‍💻 Programming Languages
+### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js&theme=dark" />
 </p>
 
-### 🌐 Web Development
+### 🌐 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,mongodb" alt="Web Development" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark" />
+</p>
+
+### ⚙️ Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
 </p>
 
 ### 🛠️ Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel" alt="Tools and Platforms" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel&theme=dark" />
 </p>
 
 ---
 
-## 🧩 Technical Skills
+## ◈ CORE COMPETENCIES
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 💻 Development
+### 💻 DEVELOPMENT
 
 - Frontend Development
 - Backend Development
@@ -97,7 +94,7 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Computer Science
+### 🧠 COMPUTER SCIENCE
 
 - Data Structures & Algorithms
 - Object-Oriented Programming
@@ -111,58 +108,114 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 
 ---
 
-## 📊 GitHub Statistics
+## ◈ FEATURED PROJECTS
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="180" />
-</p>
+### 🚀 CampusPulse
 
----
+**AI-Powered Campus Event Management Platform**
 
-## 🏆 Coding Profiles
+- Full-stack campus event management platform.
+- Student event discovery and registration.
+- Organizer dashboard for event management.
+- Role-based access for students, organizers, and admins.
 
-| Platform | Profile |
-| :--- | :--- |
-| 🟡 **LeetCode** | [25_CSE_0336](https://leetcode.com/u/25_CSE_0336/) |
-| 🟢 **HackerRank** | [priyanshu09u](https://www.hackerrank.com/profile/priyanshu09u) |
-| 🟣 **GitHub** | [priyanxxu](https://github.com/priyanxxu) |
-| 🔵 **LinkedIn** | [Priyanshu Kumar](https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/) |
-| 🌐 **Portfolio** | [Visit My Website](https://deployment1-vjyo.vercel.app/) |
+**Tech Stack:** React.js · Node.js · Express.js · MySQL
 
 ---
 
-## 🚀 What I'm Currently Working On
+## ◈ LIVE PROJECTS & DEPLOYMENTS
 
-- 🌐 Improving my **Full Stack Development** skills
-- 🧩 Practicing **Data Structures & Algorithms**
-- ☁️ Learning about **Cloud Computing**
-- 🏗️ Exploring **System Design Concepts**
-- 💡 Building real-world projects and improving my portfolio
+### 🌐 Deployed Web Project
+
+A live deployment demonstrating my web development and deployment skills.
+
+<div align="left">
+  <a href="https://deployment1-vjyo.vercel.app/">
+    <img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" alt="Live Project" />
+  </a>
+</div>
 
 ---
 
-## ⚡ Fun Facts
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanxxu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=42D9E8&icon_color=42D9E8&text_color=C9D6E8" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=priyanxxu&theme=tokyonight&hide_border=true&background=080D1A&ring=42D9E8&fire=42D9E8&currStreakLabel=42D9E8" />
+
+<br/><br/>
+
+<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=priyanxxu&bg_color=080D1A&color=C9D6E8&line=42D9E8&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## ◈ CODING PROFILES
+
+<div align="center">
+
+<a href="https://leetcode.com/u/25_CSE_0336/">
+  <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://www.hackerrank.com/profile/priyanshu09u">
+  <img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+</a>
+
+<a href="https://github.com/priyanxxu">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/priyanshu-kumar-6b81143ab/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## ◈ CURRENT FOCUS
+
+| Area | Current Focus |
+|:---|:---|
+| 🌐 Development | Full Stack Development |
+| 🧩 DSA | Problem Solving & Algorithms |
+| ☁️ Cloud | Cloud Computing |
+| 🏗️ Architecture | System Design |
+| 🚀 Projects | Real-World Applications |
+
+---
+
+## ◈ BEYOND THE CODE
 
 - 💡 I enjoy solving challenging coding problems.
-- 🔍 I love exploring new technologies and learning how things work.
-- 🐛 I believe every bug teaches something new.
-- ☕ **Coffee + Code = Productivity**
+- 🔍 Always curious about new technologies.
+- 🐛 Every bug is an opportunity to learn.
+- ☕ Coffee + Code = Productivity.
 
 ---
 
-<h2 align="center">🤝 Let's Connect & Build Something Amazing!</h2>
+<div align="center">
 
-<p align="center">
-  <i>Feel free to connect, collaborate, or discuss technology and exciting projects. 🚀</i>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,100:087E8B&height=2&section=footer" width="100%" />
 
-<p align="center">
-  <a href="https://deployment1-vjyo.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+## LET'S CONNECT & BUILD SOMETHING AMAZING
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+*Open to learning, collaboration, and exciting development opportunities.*
+
+<br/>
+
+<a href="https://github.com/priyanxxu">
+  <img src="https://img.shields.io/badge/LET'S%20CONNECT-42D9E8?style=for-the-badge&logo=github&logoColor=080D1A" />
+</a>
+
+<br/><br/>
+
+**⭐ Thanks for visiting my profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,100:080D1A&height=100&section=footer" width="100%" />
+
+</div>
