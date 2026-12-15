@@ -63,7 +63,7 @@ Explore my personal portfolio to discover my development journey,
 technical skills, projects, and experience.
 </p>
 
-<a href="https://priyanxxu.vercel.app/">
+<a href="https://sem-2-final-project.vercel.app/">
   <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
 </a>
 
