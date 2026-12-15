@@ -13,6 +13,9 @@
 
 <br/>
 
+<a href="https://priyanxxu.vercel.app/">
+  <img src="https://img.shields.io/badge/MY%20PORTFOLIO-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
+</a>
 <a href="https://github.com/priyanxxu">
   <img src="https://img.shields.io/badge/GITHUB-101B30?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -46,6 +49,25 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 - 🎯 Goal: To become a skilled Software Development Engineer.
 
 > *"Code. Learn. Build. Improve. Repeat."* 🚀
+
+---
+
+## ◈ PERSONAL PORTFOLIO
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PERSONAL%20WEBSITE-080D1A?style=for-the-badge&logo=vercel&logoColor=42D9E8" />
+
+<p>
+Explore my personal portfolio to discover my development journey,
+technical skills, projects, and experience.
+</p>
+
+<a href="https://priyanxxu.vercel.app/">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
+</a>
+
+</div>
 
 ---
 
@@ -121,17 +143,21 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 
 **Tech Stack:** React.js · Node.js · Express.js · MySQL
 
+<a href="https://github.com/priyanxxu/project/tree/main/campuspulse/server/controllers">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT%20CODE-101B30?style=for-the-badge&logo=github&logoColor=42D9E8" />
+</a>
+
 ---
 
 ## ◈ LIVE PROJECTS & DEPLOYMENTS
 
 ### 🌐 Deployed Web Project
 
-A live deployment demonstrating my web development and deployment skills.
+A deployed web project demonstrating my web development and deployment skills.
 
 <div align="left">
   <a href="https://deployment1-vjyo.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" alt="Live Project" />
+    <img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-9B8CFF?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </div>
 
@@ -208,8 +234,12 @@ A live deployment demonstrating my web development and deployment skills.
 
 <br/>
 
+<a href="https://priyanxxu.vercel.app/">
+  <img src="https://img.shields.io/badge/VISIT%20MY%20WEBSITE-42D9E8?style=for-the-badge&logo=vercel&logoColor=080D1A" />
+</a>
+
 <a href="https://github.com/priyanxxu">
-  <img src="https://img.shields.io/badge/LET'S%20CONNECT-42D9E8?style=for-the-badge&logo=github&logoColor=080D1A" />
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20GITHUB-101B30?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
